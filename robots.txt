@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://neiro-gid.github.io/sitemap.xml
